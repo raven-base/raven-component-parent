@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.raven</groupId>
+        <artifactId>raven-root</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>raven-component-parent</artifactId>
+    <packaging>pom</packaging>
+
+    <name>Raven Component Parent</name>
+    <description>Manage and configure raven common libraries and plugins</description>
+    <url>https://github.com/raven-base/raven-component-parent</url>
+
+    <scm>
+        <connection>scm:git:git@github.com:raven-base/raven-component-parent.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:raven-base/raven-component-parent.git</developerConnection>
+        <url>https://github.com/raven-base/raven-component-parent</url>
+        <tag>HEAD</tag>
+    </scm>
+
+    <properties>
+        <raven-common-dependencies-bom.version>0.0.1-SNAPSHOT</raven-common-dependencies-bom.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.raven</groupId>
+                <artifactId>raven-common-dependencies-bom</artifactId>
+                <version>${raven-common-dependencies-bom.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+</project>
